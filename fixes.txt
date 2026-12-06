@@ -7,3 +7,4 @@ Fourth bug fixed.
 Fifth bug fixed.
 
 pinkmodefix -> one more bug fixed
+purplemode fix -> another bug fixed
