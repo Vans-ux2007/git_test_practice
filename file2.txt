@@ -2,3 +2,5 @@ this is second demo file to practicing git
 adding more content to my demo file
 
 Add another demo message to file 2
+
+Add footer note to file 2
